@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lari Sifir</title>
-<meta name="claude:search" content="Lari Sifir ialah game larian sifir (times tables) untuk kanak-kanak 7 hingga 12 tahun, gaya endless runner dalam kuil berhantu waktu malam. Pemain pilih avatar blok, jawab soalan darab dengan tekan satu daripada tiga pintu sebelum pelari sampai, dan elak jatuh di simpang. Empat level ikut turutan, dari sifir 2 hingga dua digit darab satu digit, setiap satu 15 soalan, 3 nyawa dan bunyi seram.">
+<meta name="claude:search" content="Lari Sifir ialah game larian matematik (times tables, addition, subtraction, division) untuk kanak-kanak 7 hingga 12 tahun, gaya endless runner dalam kuil, hutan, kapal dan sekolah berhantu. Pemain pilih avatar blok, jawab soalan darab dengan tekan satu daripada tiga pintu sebelum pelari sampai, dan elak jatuh di simpang. Sifir, tambah, tolak dan bahagi ada empat level ikut turutan, setiap satu 15 soalan, 3 nyawa dan bunyi seram.">
 <meta name="theme-color" content="#1b0f20"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikon-192.png"><link rel="apple-touch-icon" href="ikon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="gaya.css"></head><body>
 <canvas id="c" aria-hidden="true"></canvas>
 <div id="hud" hidden>
@@ -14,7 +14,7 @@
  <header><h1>Lari Sifir</h1><p>Jawab cepat sebelum hantu dapat kau!</p></header>
  <div class="pilih"><h2>Pilih pelari</h2><div id="av" role="group" aria-label="Pilih pelari"></div><p id="nama"></p></div>
  <div class="tetap"><div id="seram" role="group" aria-label="Tahap seram"><button id="s0">Seram sikit</button><button id="s1">Seram gila</button></div><button id="suara" aria-label="Bunyi"></button></div>
- <div id="lv"></div>
+ <div id="op" role="group" aria-label="Pilih latihan"></div><div id="lv"></div>
  <button id="mula" class="besar">Mula lari</button>
  <button id="pasang" hidden>Install ke skrin utama</button></div></main>
 <div id="tutup" class="skrin" hidden><div class="papan" role="dialog" aria-labelledby="tajuk"><canvas id="potret" width="400" height="300"></canvas><h2 id="tajuk"></h2><p id="pesan"></p><div id="info"></div><div id="aksi"></div></div></div>

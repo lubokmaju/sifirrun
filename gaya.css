@@ -16,6 +16,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}button[aria-press
 #kad{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:min(330px,calc(100% - 330px));min-width:240px;background:var(--bone);color:var(--ink);border-radius:10px;padding:5px 14px 12px;text-align:center;box-shadow:0 5px 0 rgba(15,5,18,.6)}
 #kad small{font-size:14px;font-weight:700;display:block;color:#6b3b2f}#kad.simpang{background:var(--red);color:#fff}#kad.simpang small{color:#fff}
 #soal{font-weight:800;font-size:clamp(38px,7.5vmin,58px);line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap}
+#soal.panjang{font-size:clamp(34px,5.4vmin,42px)}
 #masa{height:9px;border-radius:5px;background:rgba(27,15,32,.28);overflow:hidden;margin-top:5px}#masa i{display:block;height:100%;background:var(--red);transform-origin:left}#kad.simpang i{background:var(--bone)}
 #jawab{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:min(620px,calc(100% - 24px));display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 #jawab button{height:clamp(64px,13vh,92px);background:var(--bone);color:var(--ink);font-size:clamp(34px,6vmin,50px);font-weight:800;box-shadow:0 6px 0 rgba(15,5,18,.7);padding:0}
@@ -31,6 +32,7 @@ header{text-align:center}h1{font-size:clamp(58px,15vmin,96px);color:var(--red);t
 .pilih{background:rgba(27,15,32,.88);border-radius:12px;padding:12px;text-align:center}.pilih h2{font-size:27px}
 #av{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:9px 0 6px}#av button{padding:4px 2px;height:auto}#av canvas{display:block;width:100%;aspect-ratio:.86}
 .tetap{display:flex;gap:8px}#seram{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:8px}#suara{width:112px}
+#op{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}#op button{padding:4px;font-size:15px;background:rgba(27,15,32,.88)}#op button[aria-pressed=true]{background:var(--red);color:#fff}#op b{font-size:25px;line-height:1;display:block;font-weight:800}
 #lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}#lv button{padding:8px 9px;font-size:14px;font-weight:600;line-height:1.2;text-align:left;display:flow-root;height:100%;align-content:start}#lv b{display:block;font-size:16px;font-weight:800}#lv button[aria-pressed=true]{background:#e9d3a4}#lv button:disabled{background:rgba(27,15,32,.88);color:#a893a6;cursor:default}
 .besar{background:var(--red);color:#fff;font-size:24px;font-weight:800;min-height:66px;box-shadow:0 6px 0 #7c1214;width:100%}.besar:active{transform:translateY(4px);box-shadow:0 2px 0 #7c1214}
 .papan{margin:auto;width:min(440px,100%);background:var(--bone);color:var(--ink);border-radius:14px;padding:16px 20px 20px;text-align:center;box-shadow:0 10px 0 rgba(15,5,18,.7)}
@@ -38,6 +40,6 @@ header{text-align:center}h1{font-size:clamp(58px,15vmin,96px);color:var(--red);t
 #info{margin:12px 0}#info .kira3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:14px}#info .kira3 b{display:block;font-size:28px;line-height:1.1;font-weight:800}
 #info ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}#info li{background:#e3cfae;border-radius:6px;padding:4px 10px;font-weight:800}#info .bin{height:44px;fill:#cdb898}#info .bin.y{fill:#e59a1c}
 #aksi{display:grid;gap:14px}#aksi button:not(.besar){background:#dcc7a8;color:var(--ink)}#aksi .besar{font-size:23px;min-height:58px}
-@media(max-height:560px) and (min-width:620px){.isi{width:min(860px,100%);grid-template-columns:1fr 1fr;gap:10px 16px;align-items:center}header{grid-column:1/-1}h1{font-size:48px}header p{display:none}.pilih{grid-row:span 3}.papan{width:min(640px,100%)}#potret{display:none}.papan h2{font-size:36px}#info{margin:8px 0}#aksi{grid-template-columns:1fr 1fr;align-items:end}}
+@media(max-height:560px) and (min-width:620px){.isi{width:min(860px,100%);grid-template-columns:1fr 1fr;gap:10px 16px;align-items:center}header{grid-column:1/-1}h1{font-size:48px}header p{display:none}.pilih{grid-row:span 4}.papan{width:min(640px,100%)}#potret{display:none}.papan h2{font-size:36px}#info{margin:8px 0}#aksi{grid-template-columns:1fr 1fr;align-items:end}}
 @media(prefers-reduced-motion:reduce){#nyawa svg.x.baru{animation:none}#tanda{transition:none}}
 #tanda.kira small{font:700 20px/1.3 'Baloo 2',sans-serif;text-shadow:0 2px 6px #000;margin-top:6px}
