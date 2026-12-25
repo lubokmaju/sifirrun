@@ -10,12 +10,14 @@ Game larian matematik untuk budak 7 hingga 12 tahun, dalam dunia berhantu: sifir
 - Soalan 5, 10 dan 15 ialah simpang. Salah atau lambat di situ, jatuh dan ulang level.
 - 15 soalan setiap level, dan level mesti dimain ikut turutan.
 
-| Level | × Kuil Berhantu | + Hutan Berhantu | − Laut Berhantu | ÷ Sekolah Lama |
+| Level | × Sifir | + Tambah | − Tolak | ÷ Bahagi |
 |---|---|---|---|---|
 | 1 | Sifir 2–5 | Hasil hingga 20 | Dalam 20 | Bahagi 2–5 |
 | 2 | Sifir 6–9 | 2 digit + 1 digit | 2 digit − 1 digit | Bahagi 6–9 |
 | 3 | Sifir 10–12 | 2 digit + 2 digit | 2 digit − 2 digit | Bahagi 10–12 |
 | 4 | 11–99 × 1 digit | 3 digit | 3 digit | 2–3 digit ÷ 1 digit |
+
+Latar belakang dipilih rawak setiap kali mula: 16 dunia (4 kuil, 4 hutan, 4 laut, 4 sekolah). Semua keluar dahulu sebelum berulang. Raja hantu muncul di Level 4.
 
 ## Install
 - **Android:** buka link dalam Chrome, tekan **Install ke skrin utama** di menu game.

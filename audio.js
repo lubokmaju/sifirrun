@@ -1,6 +1,6 @@
 // Semua bunyi dijana terus oleh Web Audio, tiada fail bunyi.
 class Bunyi{
- constructor(ctx){this.c=ctx||null;this.on=true;this.tahap=0;this.dunia=0;this.live=false}
+ constructor(ctx){this.c=ctx||null;this.on=true;this.tahap=0;this.dunia=0;this.rupa=0;this.live=false}
  mula(){ // mesti dipanggil dari sentuhan pemain
   if(!this.c){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;this.c=new A()}
   if(this.c.state=='suspended')this.c.resume().catch(()=>{});
@@ -37,7 +37,7 @@ class Bunyi{
     else if(this.dunia==2)q<.5?this.ombak(p):q<.8?this.locengKapal(p):this.keriut(p);
     else q<.4?this.ketuk(p):q<.7?this.kapur(p):this.locengSekolah(p);
     if(this.tahap==3&&Math.random()<.35)this.ngaum(.5,p)}
-   else if(this.tahap&&Math.random()<.45){if(this.tahap==1)this.rantai(p);else if(this.tahap==2)Math.random()<.5?this.lolong(p):this.tulang(p);else this.ngaum(.55,p)}
+   else if((this.rupa||this.tahap==3)&&Math.random()<.45){if(this.rupa==1)this.rantai(p);else if(this.rupa==2)Math.random()<.5?this.lolong(p):this.tulang(p);else this.ngaum(.55,p)}
    else if(r<.3)for(let i=0;i<3;i++)this.nada(1300+Math.random()*500,t+i*.42,.12,.07,{to:700,wet:1,pan:p});       // titisan air
    else if(r<.5)this.rantai(p);
    else if(r<.68)this.keriut(p);else if(r<.86)this.bisik(p);else this.gelak(gila?.32:.2,p,gila)}}
@@ -65,6 +65,7 @@ class Bunyi{
  degup(k){if(!this.m)return;const t=this.c.currentTime,v=.35+.5*k;for(const[d,a]of[[0,1],[.15,.7]]){this.nada(125,t+d,.17,v*a,{to:46});this.nada(210,t+d,.07,v*a*.3,{type:'triangle',to:80})}}
  tapak(i){if(!this.m)return;this.desis(this.c.currentTime,.06,.1,{f:i&1?520:640,q:1.2,pan:i&1?.15:-.15})}
  tekan(){if(!this.m)return;this.nada(520,this.c.currentTime,.09,.16,{type:'triangle',to:700})}
+ boost(){if(!this.m)return;const t=this.c.currentTime;this.desis(t,.75,.5,{f:350,to:2600,q:.9,at:.25});this.nada(180,t,.5,.12,{type:'triangle',to:620})}
  soalan(){if(!this.m)return;const t=this.c.currentTime;this.nada(220,t,1.2,.2,{wet:.7});this.nada(311,t,1.2,.12,{wet:.7})}
  betul(s=0){if(!this.m)return;const t=this.c.currentTime,k=Math.pow(2,Math.min(s,5)/12);[659,831,988,1319].forEach((f,i)=>{this.nada(f*k,t+i*.075,.55,.2,{wet:.35});this.nada(f*2*k,t+i*.075,.3,.05,{wet:.3})})}
  langgar(){if(!this.m)return;const t=this.c.currentTime;this.desis(t,.5,1.5,{f:900,to:120,q:.6,type:'lowpass'});this.nada(110,t,.4,.6,{to:38});for(let i=0;i<6;i++)this.desis(t+.08+i*.07,.06,.22,{f:900+Math.random()*1800,q:4,pan:Math.random()-.5});this.nada(233,t+.05,.8,.09,{type:'sawtooth',to:196,wet:.6});this.nada(247,t+.05,.8,.09,{type:'sawtooth',to:207,wet:.6})}
